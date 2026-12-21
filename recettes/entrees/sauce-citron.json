@@ -1,0 +1,29 @@
+{
+  "format": "toque-recettes-1",
+  "recipes": [
+    {
+      "id": "sauce-citron",
+      "title": "Sauce au yaourt et au citron",
+      "category": "Sauces",
+      "servings": 4,
+      "totalMinutes": 5,
+      "ingredients": [
+        {
+          "group": "",
+          "items": [
+            {"qty": "250", "unit": "g", "name": "de yaourt nature"},
+            {"qty": "20", "unit": "g", "name": "de jus de citron"},
+            "Sel et poivre"
+          ]
+        }
+      ],
+      "steps": [
+        {"text": "Verser le yaourt dans le bol.", "weigh": {"label": "Yaourt", "grams": 250}},
+        {"text": "Ajouter le jus de citron.", "weigh": {"label": "Jus de citron", "grams": 20}},
+        {"text": "Saler et poivrer. Fermer le couvercle."},
+        {"text": "Mélanger.", "machine": {"program": "manuel", "seconds": 15, "speed": 3, "tempC": 0}},
+        {"text": "Goûter et rectifier l’assaisonnement."}
+      ]
+    }
+  ]
+}

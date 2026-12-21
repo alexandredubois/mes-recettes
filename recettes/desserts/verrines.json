@@ -1,0 +1,24 @@
+{
+  "format": "toque-recettes-1",
+  "recipes": [
+    {
+      "id": "verrines-framboise",
+      "title": "Verrines framboise et granola",
+      "category": "Desserts",
+      "servings": 2,
+      "totalMinutes": 5,
+      "ingredients": [
+        {"group": "", "items": [
+          {"qty": "200", "unit": "g", "name": "de fromage blanc"},
+          {"qty": "100", "unit": "g", "name": "de framboises fraîches"},
+          {"qty": "30", "unit": "g", "name": "de granola"}
+        ]}
+      ],
+      "steps": [
+        {"text": "Peser le fromage blanc dans le bol.", "weigh": {"label": "Fromage blanc", "grams": 200}},
+        {"text": "Répartir le fromage blanc dans deux verres."},
+        {"text": "Ajouter les framboises lavées et le granola juste avant de servir."}
+      ]
+    }
+  ]
+}
