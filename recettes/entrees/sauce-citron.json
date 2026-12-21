@@ -3,6 +3,7 @@
   "recipes": [
     {
       "id": "sauce-citron",
+      "author": "Lili Citron",
       "title": "Sauce au yaourt et au citron",
       "category": "Sauces",
       "servings": 4,
