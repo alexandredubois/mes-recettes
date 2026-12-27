@@ -1,6 +1,14 @@
 # Mes recettes pour Monsieur Cuisine Connect
 
-Ce dépôt est prévu pour la version de Toque qui ajoute la source GitHub. Les deux exemples illustrent le format et n’ont pas été essayés sur un robot.
+Ce dépôt est prévu pour la version de Toque qui ajoute la source GitHub.
+
+## Recettes de famille
+
+- [Velouté de lentilles corail, pois chiches et tomates aux épices](recettes/soupes/veloute-lentilles-corail-pois-chiches-tomates.json) — 4 personnes, testé le 26 décembre 2026 sur Monsieur Cuisine Connect.
+
+## Exemples de format
+
+Les deux exemples ci-dessous n’ont pas été essayés sur un robot.
 
 | [Sauce au yaourt et au citron](recettes/entrees/sauce-citron.json) | [Verrines framboise et granola](recettes/desserts/verrines.json) |
 | --- | --- |

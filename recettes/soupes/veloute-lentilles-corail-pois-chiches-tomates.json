@@ -1,0 +1,55 @@
+{
+  "format": "toque-recettes-1",
+  "recipes": [
+    {
+      "id": "veloute-lentilles-corail-pois-chiches-tomates",
+      "title": "Velouté de lentilles corail, pois chiches et tomates aux épices",
+      "category": "Soupes et veloutés",
+      "servings": 4,
+      "prepMinutes": 5,
+      "totalMinutes": 33,
+      "difficulty": 1,
+      "notes": "Recette testée et appréciée le 26 décembre 2026 sur Monsieur Cuisine Connect. Compter 28 minutes de cuisson. Une cuillère à café de cumin masquait les autres saveurs. Une demi-cuillère suffit. Ajouter les tomates en seconde partie de cuisson, car leur acidité peut ralentir le ramollissement des lentilles. Aucun trempage nécessaire. Les cacahuètes apportent du croquant au velouté. Allergène : arachides.",
+      "ingredients": [
+        {
+          "group": "",
+          "items": [
+            {"qty": "200", "unit": "g", "name": "de lentilles corail"},
+            {"qty": "265", "unit": "g", "name": "de pois chiches égouttés", "note": "1 boîte de 400 g avant égouttage"},
+            {"qty": "400", "unit": "g", "name": "de tomates concassées", "note": "1 boîte"},
+            {"qty": "1", "unit": "", "name": "oignon"},
+            {"qty": "1", "unit": "gousse", "name": "d’ail"},
+            {"qty": "1", "unit": "", "name": "carotte", "note": "facultative"},
+            {"qty": "20", "unit": "g", "name": "d’huile d’olive"},
+            {"qty": "700", "unit": "ml", "name": "d’eau chaude"},
+            {"qty": "1", "unit": "cube", "name": "de bouillon"},
+            {"qty": "½", "unit": "c. à café", "name": "de cumin"},
+            {"qty": "1", "unit": "c. à café", "name": "de curry"},
+            {"qty": "½", "unit": "c. à café", "name": "de paprika"},
+            {"qty": "½", "unit": "c. à café", "name": "de sel", "note": "à ajuster selon le bouillon"},
+            {"qty": "3 à 4", "unit": "tours de moulin", "name": "à poivre"},
+            "Quelques cacahuètes concassées pour le dressage (arachides)"
+          ]
+        }
+      ],
+      "steps": [
+        {"text": "Peser les lentilles corail sèches dans le bol propre. Les verser dans une passoire fine, les rincer et les laisser égoutter.", "weigh": {"label": "Lentilles corail", "grams": 200}},
+        {"text": "Éplucher l’oignon et l’ail, les mettre dans le bol et verrouiller le couvercle avec le gobelet doseur. Hacher.", "machine": {"program": "manuel", "seconds": 8, "speed": 6, "tempC": 0}},
+        {"text": "Racler les parois du bol et ajouter l’huile d’olive.", "weigh": {"label": "Huile d’olive", "grams": 20}},
+        {"text": "Verrouiller le couvercle et faire revenir sans le gobelet doseur.", "machine": {"program": "manuel", "seconds": 240, "speed": 1, "tempC": 120}},
+        {"text": "Ajouter le cumin, le curry et le paprika. Refermer le couvercle et faire revenir sans le gobelet doseur.", "machine": {"program": "manuel", "seconds": 60, "speed": 1, "tempC": 120}},
+        {"text": "Ajouter les lentilles rincées et la carotte coupée en fines rondelles, si utilisée."},
+        {"text": "Ajouter 700 ml d’eau chaude. La balance donne un repère approximatif. Pour mesurer le volume, utiliser un verre doseur.", "weigh": {"label": "Eau chaude", "grams": 700}},
+        {"text": "Ajouter le cube de bouillon, le sel selon le bouillon et le poivre. Verrouiller le couvercle avec le gobelet doseur et cuire.", "machine": {"program": "manuel", "seconds": 900, "speed": 1, "tempC": 100}},
+        {"text": "Ajouter les tomates concassées.", "weigh": {"label": "Tomates concassées", "grams": 400}},
+        {"text": "Égoutter les pois chiches, puis les ajouter au bol.", "weigh": {"label": "Pois chiches égouttés", "grams": 265}},
+        {"text": "Verrouiller le couvercle avec le gobelet doseur et poursuivre la cuisson.", "machine": {"program": "manuel", "seconds": 480, "speed": 1, "tempC": 100}},
+        {"text": "Vérifier que le couvercle et le gobelet doseur sont bien verrouillés et que le bol est sous le repère MAX. Commencer le mixage sans chauffe à vitesse 4. Respecter les limites et la confirmation de mixage à chaud affichées par Toque.", "machine": {"program": "manuel", "seconds": 10, "speed": 4, "tempC": 0}},
+        {"text": "Laisser le couvercle et le gobelet doseur en place. Lancer le deuxième palier de mixage à vitesse 6 si le robot l’autorise.", "machine": {"program": "manuel", "seconds": 15, "speed": 6, "tempC": 0}},
+        {"text": "Garder le gobelet doseur verrouillé et terminer à vitesse 8 si le robot l’autorise.", "machine": {"program": "manuel", "seconds": 20, "speed": 8, "tempC": 0}},
+        {"text": "Attendre l’arrêt complet des lames, goûter et rectifier l’assaisonnement. Si le velouté est trop épais, ajouter un peu d’eau."},
+        {"text": "Servir chaud, parsemé de cacahuètes concassées. Allergène : arachides."}
+      ]
+    }
+  ]
+}
